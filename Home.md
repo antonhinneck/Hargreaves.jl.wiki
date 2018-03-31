@@ -7,4 +7,4 @@ The package relies on the packages Cairo, DataFrames and Colors to produce these
 
 The following is an example of plots that can be generated.
 
-![Wire plot](https://drive.google.com/file/d/1du5tZw1YLkPv5wqCTZButi-9q_-h9cVP/view?usp=sharing)
+![](https://drive.google.com/file/d/1du5tZw1YLkPv5wqCTZButi-9q_-h9cVP/view?usp=sharing)
