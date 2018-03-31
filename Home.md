@@ -5,6 +5,7 @@ Such nodes might represent work shops, airports, cities, ...
 
 The package relies on the packages Cairo, DataFrames and Colors to produce these plots.
 
-The following is an example of plots that can be generated.
+The following is an **example** of plots that can be generated.
 
-![Wire plot](https://drive.google.com/open?id=1du5tZw1YLkPv5wqCTZButi-9q_-h9cVP)
+<a href="https://drive.google.com/uc?export=view&id=1du5tZw1YLkPv5wqCTZButi-9q_-h9cVP"><img src="https://drive.google.com/uc?export=view&id=1du5tZw1YLkPv5wqCTZButi-9q_-h9cVP" style="display: block;
+    margin-left: auto; margin-right: auto; width: 500px; max-width: 100%; height: auto" title="Click for the larger version." /></a>
