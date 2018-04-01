@@ -16,9 +16,9 @@ The following is an **example** of plots that can be generated.
 
 Currently only one function is exposed to the user, which is called _wireplot()_.
 
-function wireplot(connections::Array{Int64,2}, res_x = 4096, res_y = 4096, plot_to_surface_ratio = 0.9, plot_name = "wireplot.svg")
-...
-end
+`function wireplot(connections::Array{Int64,2}, res_x = 4096, res_y = 4096, plot_to_surface_ratio = 0.9, plot_name = "wireplot.svg")`
+`...`
+`end`
 
 The array connections must be an array with 2 columns, consisting of node ids. The node ids in the first and second column of a row are interpreted to pose a respective start and end of an arc. The direction is currently not considered.
 
