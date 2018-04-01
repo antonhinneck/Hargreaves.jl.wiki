@@ -1,3 +1,5 @@
+# General Information
+
 This is a package created to plot connections in networks.
 
 In many applications it can be useful to visualize connections between nodes. 
