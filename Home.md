@@ -20,7 +20,7 @@ function wireplot(connections::Array{Int64,2}, res_x = 4096, res_y = 4096, plot_
 ...
 end
 
-The array connections must be an array with 2 columns, consisting of node id's. The node ids in the first and second column of a row are interpreted to pose a respective start and end of an arc. The direction is currently not considered.
+The array connections must be an array with 2 columns, consisting of node ids. The node ids in the first and second column of a row are interpreted to pose a respective start and end of an arc. The direction is currently not considered.
 
 In order to not run into issues, the node's ids must be greater or equal to 1.
 
