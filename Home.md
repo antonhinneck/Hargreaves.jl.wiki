@@ -31,3 +31,4 @@ The following improvements are planned:
 * Exposing more style parameters
 * Control over node labels
 * More color schemes
+* Dynamic size adjustments
