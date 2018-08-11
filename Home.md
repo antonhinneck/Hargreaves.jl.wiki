@@ -30,7 +30,7 @@ Currently the option to adjust the plot's layout is added.
 The layout will be defined as follows.
 Further configurations will be added.
 
-<a href="https://drive.google.com/open?id=1iAL_FvzhBS_goYp0s49ZGROHPNSnFf1Y-mcHT"><img src="https://drive.google.com/open?id=1iAL_FvzhBS_goYp0s49ZGROHPNSnFf1Y-mcHT" style="display: block;
+<a href="https://drive.google.com/uc?id=1iAL_FvzhBS_goYp0s49ZGROHPNSnFf1Y-mcHT"><img src="https://drive.google.com/uc?id=1iAL_FvzhBS_goYp0s49ZGROHPNSnFf1Y-mcHT" style="display: block;
     margin-left: auto; margin-right: auto; width: 500px; max-width: 100%; height: auto" title="Click for the larger version." /></a>
 
 # Further Development
