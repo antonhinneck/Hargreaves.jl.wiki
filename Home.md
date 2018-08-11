@@ -24,6 +24,15 @@ The array connections must be an array with 2 columns, consisting of node ids. T
 
 In order to not run into issues, the node's ids must be greater or equal to 1.
 
+# Current Development
+
+Currently the option to adjust the plot's layout is added.
+The layout will be defined as follows.
+Further configurations will be added.
+
+<a href="https://drive.google.com/file/d/1iAL_FvzhBS_goYp0s49ZGROHPNSnFf1Y/view?usp=sharing"><img src="https://drive.google.com/file/d/1iAL_FvzhBS_goYp0s49ZGROHPNSnFf1Y/view?usp=sharing" style="display: block;
+    margin-left: auto; margin-right: auto; width: 500px; max-width: 100%; height: auto" title="Click for the larger version." /></a>
+
 # Further Development
 
 The following improvements are planned:
